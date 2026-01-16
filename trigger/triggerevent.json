@@ -1,0 +1,24 @@
+{
+	"name": "triggerevent",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Started",
+		"pipelines": [
+			{
+				"pipelineReference": {
+					"referenceName": "pipeline2",
+					"type": "PipelineReference"
+				}
+			}
+		],
+		"type": "BlobEventsTrigger",
+		"typeProperties": {
+			"blobPathBeginsWith": "/testcon/blobs/",
+			"ignoreEmptyBlobs": true,
+			"scope": "/subscriptions/30748a48-7d47-48bf-83cc-ee6ec3330f51/resourceGroups/Rg01/providers/Microsoft.Storage/storageAccounts/dftestgit",
+			"events": [
+				"Microsoft.Storage.BlobDeleted"
+			]
+		}
+	}
+}
