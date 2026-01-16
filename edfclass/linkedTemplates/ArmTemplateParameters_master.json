@@ -5,6 +5,9 @@
 		"factoryName": {
 			"value": "edfclass"
 		},
+		"triggerevent_properties_typeProperties_scope": {
+			"value": "/subscriptions/30748a48-7d47-48bf-83cc-ee6ec3330f51/resourceGroups/Rg01/providers/Microsoft.Storage/storageAccounts/dftestgit"
+		},
 		"containerUri": {
 			"value": ""
 		},
